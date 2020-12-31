@@ -1,0 +1,2 @@
+# About Us
+We are a charity project from Switzerland. We take old Laptops, delet the old data and reinstall a new operating system. One of our tools is a pxe-Server. To observe the usage of the different resources, i've written these scripts and webpage. Since we work in our spare time for the project and these are a sideproject, i don't can invest much time in the development. But I give my best to publish the Software in a usable status.
